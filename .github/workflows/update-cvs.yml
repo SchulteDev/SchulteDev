@@ -90,7 +90,7 @@ jobs:
           path: curriculum_vitae/scripts/lcov.info
           retention-days: 7
       - name: SonarQube Scan
-        uses: sonarsource/sonarqube-scan-action@v8
+        uses: sonarsource/sonarqube-scan-action@v9
         with:
           projectBaseDir: curriculum_vitae/scripts/
         env:
