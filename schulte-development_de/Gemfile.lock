@@ -1,7 +1,7 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    Ascii85 (2.0.1)
+    Ascii85 (2.0.2)
     addressable (2.9.2)
       public_suffix (>= 2.0.2, < 8.0)
     afm (0.2.2)
@@ -46,7 +46,7 @@ GEM
       bigdecimal
       rake (~> 13.3)
     hashery (2.1.2)
-    html-proofer (5.2.3)
+    html-proofer (5.2.4)
       addressable (~> 2.3)
       async (~> 2.1)
       benchmark (~> 0.5)
@@ -105,12 +105,12 @@ GEM
     mercenary (0.4.0)
     metrics (0.15.0)
     mini_portile2 (2.8.9)
-    nokogiri (1.19.7)
+    nokogiri (1.19.8)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
-    nokogiri (1.19.7-x86_64-linux-gnu)
+    nokogiri (1.19.8-x86_64-linux-gnu)
       racc (~> 1.4)
-    nokogiri (1.19.7-x86_64-linux-musl)
+    nokogiri (1.19.8-x86_64-linux-musl)
       racc (~> 1.4)
     openssl (3.3.3)
     pathutil (0.16.2)
